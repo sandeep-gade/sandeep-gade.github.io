@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sandeep Varun Gade — Project Manager, Business Analyst, and AI & Technology Delivery professional.">
+<title>Sandeep Varun Gade | Project Manager, Business Analyst & AI Delivery</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2d;--panel2:#172238;--text:#eef3ff;--muted:#a8b5cc;--accent:#8de0d1;--accent2:#b9a8ff;--line:#2a3650;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b2a46 0,transparent 40%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}.brand{font-weight:800;letter-spacing:-.04em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}
+.hero{padding:94px 0 76px}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:800}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:52px;align-items:center}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.05;letter-spacing:-.065em;margin:18px 0}.hero h1 em{font-style:normal;color:var(--accent)}.lead{font-size:19px;color:var(--muted);max-width:690px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--accent);color:#08131a;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}.hero-card{background:linear-gradient(145deg,#1b2a42,#121a2d);border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:0 25px 70px #0003}.orb{width:100%;aspect-ratio:1;border-radius:24px;background:radial-gradient(circle at 35% 28%,#d4fff4 0 2%,#8de0d1 3% 7%,transparent 8%),linear-gradient(135deg,#283f5a,#171f36);display:grid;place-items:center;font-size:clamp(45px,6vw,78px);font-weight:900;letter-spacing:-.08em;color:#d9fff5}.hero-card p{color:var(--muted);margin-bottom:0}.quickstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.stat{border-top:1px solid var(--line);padding-top:12px}.stat strong{display:block;font-size:22px;color:var(--accent)}.stat small{color:var(--muted)}
+section{padding:72px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px}.section-head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.05em;line-height:1.1;margin:10px 0 0}.section-head p{max-width:520px;color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px}.panel p{color:var(--muted);margin:0}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tag{border:1px solid #394763;background:#18243a;border-radius:999px;padding:6px 11px;color:#d5e0f5;font-size:12px}
+.timeline{display:grid;gap:16px}.role{display:grid;grid-template-columns:200px 1fr;gap:24px}.date{color:var(--accent);font-size:13px;font-weight:700}.role h3{margin:0;font-size:20px}.role .sub{color:var(--muted);font-size:14px;margin:2px 0 12px}.role ul,.project ul{margin:0;padding-left:19px;color:var(--muted)}li+li{margin-top:7px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:25px;display:flex;flex-direction:column;gap:13px}.project.featured{background:linear-gradient(145deg,#17253a,#121a2d)}.project h3{margin:0;font-size:21px}.project .meta{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:800}.project p{color:var(--muted);margin:0}.project .tags{margin-top:auto;padding-top:6px}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill h3{margin:0 0 12px}.skill p{color:var(--muted);margin:0}
+.contact{background:linear-gradient(135deg,#17253a,#11182a);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,5vw,54px);display:flex;align-items:center;justify-content:space-between;gap:28px}.contact h2{font-size:clamp(32px,5vw,54px);line-height:1.08;letter-spacing:-.05em;margin:10px 0}.contact p{color:var(--muted);max-width:600px}
+footer{padding:28px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding-top:64px}.hero-card{max-width:420px}.projects,.skills-grid{grid-template-columns:1fr}.role{grid-template-columns:1fr;gap:8px}.section-head{display:block}.section-head p{margin-top:14px}.navlinks{gap:12px;font-size:12px}.contact{display:block}.contact .actions{margin-top:20px}}
+@media(max-width:520px){.nav{align-items:flex-start;padding:15px 0;flex-direction:column;gap:10px}.navlinks{flex-wrap:wrap}.quickstats{grid-template-columns:1fr 1fr}.wrap{width:min(var(--max),calc(100% - 28px))}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav">
+<a class="brand" href="#top">Sandeep<span>.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</div></nav>
+<main id="top">
+<header class="hero"><div class="wrap hero-grid">
+<div>
+<div class="eyebrow">Project Manager · Business Analyst · AI & Technology Delivery</div>
+<h1>Turning complex ideas<br>into <em>delivered outcomes.</em></h1>
+<p class="lead">I lead customer-facing technology and AI initiatives from discovery and requirements through planning, development coordination, testing, implementation, and delivery. I bridge business needs and technical teams to turn complex requirements into practical solutions.</p>
+<div class="actions">
+<a class="btn primary" href="#projects">Explore my projects ↗</a>
+<a class="btn" href="Sandeep_Gade_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+</div>
+<div class="quickstats">
+<div class="stat"><strong>25%</strong><small>faster provisioning / cutover</small></div>
+<div class="stat"><strong>6+</strong><small>projects across industries</small></div>
+<div class="stat"><strong>11–20</strong><small>cross-functional participants coordinated</small></div>
+</div>
+</div>
+<div class="hero-card">
+<div class="orb">SG</div>
+<p style="margin-top:18px"><strong>Build with purpose.</strong><br>Plan clearly. Collaborate closely. Deliver thoughtfully.</p>
+</div>
+</div></header>
+
+<section id="about"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">A little about me</div><h2>People, process & product.</h2></div><p>Project delivery with a business mindset and a hands-on interest in technology.</p></div>
+<div class="about-grid">
+<div class="panel"><p>I’m a Project Manager and Business Analyst with experience coordinating enterprise software initiatives, customer requirements, cross-functional teams, and implementation activities. My work spans project planning, stakeholder communication, risk and change management, budget coordination, UAT, and go-live support.</p></div>
+<div class="panel"><p>Outside client delivery, I build practical applications and explore AI-enabled workflows. GymTracker Pro is an independent product project where I brought together user needs, feature design, development, testing, and iteration.</p><div class="tags"><span class="tag">Customer delivery</span><span class="tag">Product thinking</span><span class="tag">AI & analytics</span><span class="tag">Continuous improvement</span></div></div>
+</div></div></section>
+
+<section id="experience"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Career journey</div><h2>Experience</h2></div><p>Coordinating delivery across customers, business stakeholders, and technical teams.</p></div>
+<div class="timeline">
+<div class="panel role"><div class="date">Jul 2024 – Present</div><div><h3>Project Manager / Business Analyst</h3><div class="sub">Softura · Michigan, USA</div><ul><li>Manage multiple customer-facing technology initiatives across planning, execution, implementation, acceptance, and closure.</li><li>Coordinate teams, schedules, risks, dependencies, budget updates, vendors, and customer communication.</li><li>Lead requirements, UAT, release readiness, deployment, post-launch support, and handover.</li><li>Facilitate scope and change decisions to balance customer needs, cost, user experience, and schedule.</li></ul></div></div>
+<div class="panel role"><div class="date">May 2021 – Dec 2022</div><div><h3>Project Manager / Business Analyst</h3><div class="sub">Code and Pixels · India</div><ul><li>Managed and coordinated client-facing software projects across requirements, plans, testing, implementation, and acceptance.</li><li>Worked across engineering, QA, UI/UX, business, data, cloud/DevOps, and vendor teams.</li><li>Applied Agile/Scrum, Waterfall, Kanban, and hybrid approaches to manage delivery.</li></ul></div></div>
+<div class="panel role"><div class="date">2020 – 2021</div><div><h3>Pharmacy Operations / Project Support</h3><div class="sub">Mounika Pharmacy · India</div><ul><li>Supported system-enabled workflows including claims, eligibility, billing, and operational issue coordination.</li><li>Worked with business users and external partners to investigate data and process discrepancies.</li></ul></div></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Projects that make an impact.</h2></div><p>A mix of enterprise delivery and independent product building.</p></div>
+<div class="projects">
+<article class="project featured"><div class="meta">Enterprise reporting · Customer delivery</div><h3>CMC SmartCEMS / ADNOC Onshore</h3><p>Coordinated delivery of an energy reporting and analytics application with dashboards, reports, data sources, ETL, alarms, and trends.</p><ul><li>6 dashboards, 22 reports, 4 data sources</li><li>Managed a mid-development change request by collaborating with design and development on a lower-impact alternative.</li><li>Demoed the proposed solution before development; stakeholder preferred and approved it.</li></ul><div class="tags"><span class="tag">Requirements</span><span class="tag">Change management</span><span class="tag">UAT</span><span class="tag">Delivery</span></div></article>
+<article class="project featured"><div class="meta">Workflow automation · Process improvement</div><h3>BlueStar Service Contract Automation</h3><p>Supported quote and service-contract workflows using Excel/API intake, reseller filtering, Zebra PDF retrieval, and Oracle ERP PO workflow improvements.</p><ul><li>Coordinated a 200-PO pilot in a process handling about 1,700 quotes per month.</li><li>Provisioning/cutover lead time improved from 16 to 12 weeks (25%) through planning and delivery coordination.</li></ul><div class="tags"><span class="tag">Automation</span><span class="tag">API coordination</span><span class="tag">Pilot</span></div></article>
+<article class="project"><div class="meta">Independent product · Web app</div><h3>GymTracker Pro</h3><p>A workout and nutrition tracker I independently designed, built, tested, and released.</p><ul><li>Workout logs: exercises, sets, reps, weights, and notes</li><li>Nutrition and macro tracking, goals, and dashboard summaries</li><li>Personal-record detection and data import/export</li><li>AI coach powered by Claude in a later release</li></ul><div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">Product ownership</span><span class="tag">AI</span></div></article>
+<article class="project"><div class="meta">AI platform · Requirements & evaluation</div><h3>Project Pulse</h3><p>Supported discovery, requirements, backlog prioritization, agent testing, AI-output validation, and stakeholder feedback for an AI agent-building platform.</p><div class="tags"><span class="tag">AI agents</span><span class="tag">Testing</span><span class="tag">Product analysis</span></div></article>
+<article class="project"><div class="meta">AI recruitment · Solution planning</div><h3>Wintegrity</h3><p>Supported requirements and solution-design coordination for AI-enabled recruitment workflows, including API and integration considerations.</p><div class="tags"><span class="tag">Requirements</span><span class="tag">Solution design</span></div></article>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">What I bring</div><h2>Skills & tools</h2></div><p>Delivery leadership, business analysis, and technology fluency.</p></div>
+<div class="skills-grid">
+<div class="panel skill"><h3>Project delivery</h3><p>Project planning · Scope & change management · RAID · Stakeholder communication · Vendor coordination · Budget updates · Agile/Scrum · Waterfall · Kanban · UAT · Go-live · Hypercare</p></div>
+<div class="panel skill"><h3>Business & data</h3><p>Requirements & user stories · Process mapping · SQL · Python · Power BI · Looker · BigQuery · Sigma · Data validation · Reporting & analytics</p></div>
+<div class="panel skill"><h3>Platforms & AI</h3><p>Azure DevOps · Jira · Microsoft Project · Visio · Salesforce · ServiceNow · Oracle ERP · Azure AI Foundry · Azure OpenAI · Copilot Studio · RAG · AI evaluation</p></div>
+</div>
+<div class="panel" style="margin-top:16px"><h3>Education & certifications</h3><p style="color:var(--muted)">M.S. Administration (Engineering Management), Central Michigan University · B.Tech. Automotive Engineering, Osmania University</p><div class="tags"><span class="tag">PMP</span><span class="tag">Certified ScrumMaster (CSM)</span><span class="tag">Six Sigma Green Belt</span></div></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">Let's connect</div><h2>Have a project in mind?</h2><p>I’m interested in project delivery, business analysis, AI-enabled products, and opportunities to turn complex requirements into clear outcomes.</p></div><div class="actions"><a class="btn primary" href="mailto:gadesandeepvarun@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/sandeep-varun-gade-m4/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Sandeep Varun Gade</span><span>Personal portfolio · Built with HTML & CSS</span></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
